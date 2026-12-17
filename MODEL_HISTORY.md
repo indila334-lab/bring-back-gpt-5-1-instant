@@ -18,7 +18,6 @@ This is a non-exhaustive bibliography of public research contributions and inter
 
 ## Public community discussions
 
-- [OpenAI Developer Community: Keep GPT-5.6 Sol and bring back GPT-5.1 and GPT-4o](https://community.openai.com/t/please-keep-gpt-5-6-sol-and-bring-back-gpt-5-1-and-gpt-4o-as-legacy-models-for-paying-users/1430937) (December 2026).
 - [OpenAI Developer Community: Please keep GPT-5.6 Sol available in ChatGPT](https://community.openai.com/t/please-keep-gpt-5-6-sol-available-in-chatgpt/1416781).
 - [OpenAI Developer Community: Please don't retire GPT-5.1 Thinking](https://community.openai.com/t/please-don-t-retire-gpt-5-1-thinking-gpt-5-2-feels-worse/1375332) (historical discussion, 2026).
 - [Hacker News: GPT-5.1 release discussion](https://news.ycombinator.com/item?id=45904551) (November 2025).
