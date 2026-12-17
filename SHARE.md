@@ -1,16 +1,18 @@
 # Share the initiative
 
-Please share only where relevant and permitted. Do not mass-post, tag unrelated maintainers, or submit repeated petition signatures. We are independent of OpenAI and the petition organizer.
+Please share only where relevant and permitted. Do not mass-post, tag unrelated maintainers, or submit repeated petition signatures. We are independent of OpenAI and the organizer of the related petition.
 
 ## Public links
 
+- [Campaign website](https://bringback51.pages.dev/)
+- [Our petition](https://www.change.org/BRING_BACK5-1)
 - [GitHub project](https://github.com/indila334-lab/bring-back-gpt-5-1-instant)
 - [Existing Change.org petition](https://www.change.org/p/keep-gpt-5-6-sol-in-chatgpt-plus-bring-back-gpt-5-1-and-gpt-4o-as-legacy-models)
 - [Community conversation](https://github.com/indila334-lab/bring-back-gpt-5-1-instant/issues/1)
 
 ## Short social post (English)
 
-> Newer does not always mean better. Bring back GPT-5.1 Instant, GPT-5.1 Thinking and GPT-4o as selectable models in ChatGPT, including Plus. Preserve user choice. Sign the existing petition and share your experience: https://github.com/indila334-lab/bring-back-gpt-5-1-instant
+> Newer does not always mean better. Bring back GPT-5.1 Instant, GPT-5.1 Thinking and GPT-4o as selectable models in ChatGPT, including Plus. Preserve user choice. Sign our petition and share your experience: https://bringback51.pages.dev/
 
 ## Developer community post (English)
 
@@ -18,7 +20,7 @@ Please share only where relevant and permitted. Do not mass-post, tag unrelated 
 
 ## Short social post (Russian)
 
-> Новее не всегда означает лучше. Верните GPT-5.1 Instant, GPT-5.1 Thinking и GPT-4o в список доступных моделей ChatGPT, в том числе на Plus. Дайте пользователям право выбора. Существующая петиция и открытый проект: https://github.com/indila334-lab/bring-back-gpt-5-1-instant
+> Новее не всегда означает лучше. Верните GPT-5.1 Instant, GPT-5.1 Thinking и GPT-4o в список доступных моделей ChatGPT, в том числе на Plus. Дайте пользователям право выбора. Петиции и открытый проект: https://bringback51.pages.dev/
 
 ## Scope
 
