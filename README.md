@@ -19,7 +19,9 @@ We want model choice to remain meaningful for users whose workflows or preferenc
 
 - Restore GPT-5.1 Instant, GPT-5.1 Thinking and GPT-4o as optional legacy models for paying users.
 - Preserve access to GPT-5.6 Sol without a separate additional charge, consistent with the linked petition.
-- Give users clear advance notice of model retirements and meaningful migration options.
+- Offer meaningful continuity options before retirement: optional legacy access, a clearly defined extended access period, or a voluntary migration path. Advance notice alone is not a substitute for choice.
+- Keep ordinary text conversations with restored Instant models included in eligible subscriptions, without a separate per-token surcharge or mandatory API access.
+- Make any shared token allowances, credit rates, model availability and reset periods transparent before subscription purchase or renewal.
 - Consider sustainable legacy access, including transparent capacity and cost trade-offs.
 - Evaluate conversational and creative quality alongside technical benchmarks.
 
