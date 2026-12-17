@@ -24,6 +24,14 @@ body::before{content:"";position:absolute;z-index:-1;pointer-events:none;top:0;l
 .hero .supportbox{background:rgba(13,36,25,.89);backdrop-filter:blur(4px)}
 .hero .btn:not(.primary){background:rgba(8,18,24,.82)}
 @media(max-width:600px){body::before{height:max(100svh,1050px);background-image:linear-gradient(180deg,rgba(8,15,20,.16) 0%,rgba(8,15,20,.25) 48%,rgba(16,21,30,.47) 75%,#10151e 100%),url("assets/pluto-mobile.svg");background-position:center top}.hero{padding-top:30px}}
+
+/* Tactile voting button: raised bevel and a physical press. */
+.votebtn{position:relative;display:block;margin-bottom:9px;padding:17px 12px 15px;border:2px solid #b9ffd0;border-bottom-color:#439f64;border-right-color:#63c77d;border-radius:12px;background:linear-gradient(180deg,#c1ffd2 0%,#9afaaf 18%,#71e990 67%,#52cb74 100%);box-shadow:inset 0 2px 2px #e4ffeccc,inset 0 -3px 4px #237b3b40,0 7px 0 #236b3a,0 9px 0 #10371f,0 12px 17px #0009,0 0 24px #65ef8750;text-shadow:0 1px 0 #d9ffe680;transition:transform .12s,box-shadow .12s,filter .12s;touch-action:manipulation}
+.votebtn:not(:disabled):hover{filter:brightness(1.07)}
+.votebtn:not(:disabled):active{transform:translateY(7px);box-shadow:inset 0 2px 5px #237b3b60,0 2px 0 #10371f,0 4px 8px #0009}
+.votebtn:disabled{opacity:.65;box-shadow:inset 0 1px 3px #ffffff40,0 3px 0 #236b3a}
+.votebtn .votehint{display:block;margin-top:8px;font-size:.73em;font-weight:650;letter-spacing:.025em}
+@media(prefers-reduced-motion:reduce){.votebtn{transition:none}}
 </style>
 </head>
 <body>
@@ -34,7 +42,7 @@ body::before{content:"";position:absolute;z-index:-1;pointer-events:none;top:0;l
 <h1>WE WANT<br><span class="model">GPT-5.1 Instant</span><br>BACK.</h1>
 <p class="lead"><strong>Newer does not always mean better. Give users a choice.</strong></p>
 <p class="muted">We advocate for the return of GPT-5.1 Instant as a selectable legacy model directly in ChatGPT. Different models serve different people and workflows.</p>
-<div class="supportbox" id="support"><button id="vote" class="votebtn" disabled>WE WANT GPT-5.1 INSTANT BACK!</button><p id="status" role="status" aria-live="polite">Loading anonymous support counter…</p><p class="fine">No account or email. One expression of support per browser (cookie-based, not verified). These are not Change.org signatures. Do not vote repeatedly using other browsers or cleared cookies.</p></div><div class="buttons"><a class="btn primary" href="https://www.change.org/BRING_BACK5-1">Sign our petition</a><a class="btn" href="https://github.com/indila334-lab/bring-back-gpt-5-1-instant/issues/2">Public appeal on GitHub</a><a class="btn" href="https://github.com/indila334-lab/bring-back-gpt-5-1-instant">Explore the project on GitHub</a></div>
+<div class="supportbox" id="support"><button id="vote" class="votebtn" disabled>WE WANT GPT-5.1 INSTANT BACK!<span class="votehint">PRESS TO VOTE · No registration</span></button><p id="status" role="status" aria-live="polite">Loading anonymous support counter…</p><p class="fine">No account or email. One expression of support per browser (cookie-based, not verified). These are not Change.org signatures. Do not vote repeatedly using other browsers or cleared cookies.</p></div><div class="buttons"><a class="btn primary" href="https://www.change.org/BRING_BACK5-1">Sign our petition</a><a class="btn" href="https://github.com/indila334-lab/bring-back-gpt-5-1-instant/issues/2">Public appeal on GitHub</a><a class="btn" href="https://github.com/indila334-lab/bring-back-gpt-5-1-instant">Explore the project on GitHub</a></div>
 <p class="fine">Our petition focuses exclusively on GPT-5.1 Instant. Our GitHub page links to this same anonymous vote. Verified Change.org signatures are counted separately. No donations or account registration on this website.</p>
 </header>
 <section aria-labelledby="why"><h2 id="why">What model changes can mean</h2><div class="grid">
