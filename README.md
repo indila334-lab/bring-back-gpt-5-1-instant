@@ -2,7 +2,7 @@
 
 **Newer does not always mean better. Give users a choice.**
 
-An independent, international community initiative advocating for the restoration of GPT-5.1 Instant, GPT-5.1 Thinking and GPT-4o as optional legacy models, and for continued access to GPT-5.6 Sol.
+An independent, international community initiative advocating for the restoration of GPT-5.1 Instant as a selectable legacy model directly in ChatGPT.
 
 [![Sign the petition](https://img.shields.io/badge/Change.org-Sign%20the%20petition-D9232E?style=for-the-badge)](https://www.change.org/BRING_BACK5-1)
 [![GitHub stars](https://img.shields.io/github/stars/indila334-lab/bring-back-gpt-5-1-instant?style=for-the-badge)](https://github.com/indila334-lab/bring-back-gpt-5-1-instant/stargazers)
@@ -17,15 +17,15 @@ We want model choice to remain meaningful for users whose workflows or preferenc
 
 ## Our single request to OpenAI
 
-Restore GPT-5.1 Instant, GPT-5.1 Thinking and GPT-4o as selectable models directly in ChatGPT, including on the Plus plan, and retain access to GPT-5.6 Sol.
+**Restore GPT-5.1 Instant as a selectable legacy model directly in ChatGPT, including on the Plus plan.**
 
-We ask for the availability of these models alongside newer ones, not for the reversal of a pricing or token policy. We leave implementation, usage limits, pricing and infrastructure arrangements to OpenAI. API-only access is not a substitute for choice in the ChatGPT interface.
+We ask for the availability of GPT-5.1 Instant alongside newer ones, not for the reversal of a pricing or token policy. We leave implementation, usage limits, pricing and infrastructure arrangements to OpenAI. API-only access is not a substitute for choice in the ChatGPT interface.
 
-The related independent petition may contain additional requests. Our initiative focuses on model choice.
+The related independent petition may contain additional requests. Our independent campaign has one specific goal: GPT-5.1 Instant.
 
 ## How to participate
 
-1. **Sign our petition** if you agree with its request. The related independent petition is also linked above. Please sign each petition at most once and follow the platform's rules.
+1. **Sign our petition** if you agree with its request. The related independent petition is listed separately for reference. Please sign each petition at most once and follow the platform's rules.
 2. **Star this repository** to show interest and help others discover it. A star is not a petition signature.
 3. **Open an issue** with a first-hand experience, anonymized comparison, or constructive proposal.
 4. **Share the repository** in relevant communities where such posts are welcome.
