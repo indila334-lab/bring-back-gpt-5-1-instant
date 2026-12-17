@@ -26,4 +26,4 @@ This is a non-exhaustive bibliography of public research contributions and inter
 
 The community discussions do not establish participation by the named researchers. Respect each forum's scope and rules. Do not tag people indiscriminately or post campaign links where prohibited.
 
-Our request remains unchanged: restore selectable older models directly in ChatGPT, including Plus, and leave the implementation and pricing to OpenAI.
+Our campaign specifically requests the restoration of GPT-5.1 Instant as a selectable legacy model directly in ChatGPT, including Plus. Historical references to other models and other campaigns are provided for context only. Implementation and pricing are left to OpenAI.
