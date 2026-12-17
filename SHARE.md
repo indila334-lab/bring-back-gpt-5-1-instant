@@ -4,15 +4,16 @@ Please share only where relevant and permitted. Do not mass-post, tag unrelated 
 
 ## Public links
 
+- [WE WANT GPT-5.1 INSTANT BACK! — No-registration vote](https://bringback51.pages.dev/#support)
 - [Campaign website](https://bringback51.pages.dev/)
 - [Our petition](https://www.change.org/BRING_BACK5-1)
 - [GitHub project](https://github.com/indila334-lab/bring-back-gpt-5-1-instant)
-- [I want GPT-5.1 Instant back! — GitHub appeal](https://github.com/indila334-lab/bring-back-gpt-5-1-instant/issues/2)
+- [Public GitHub appeal](https://github.com/indila334-lab/bring-back-gpt-5-1-instant/issues/2)
 - [Community conversation](https://github.com/indila334-lab/bring-back-gpt-5-1-instant/issues/1)
 
 ## Short social post (English)
 
-> Newer does not always mean better. Bring back GPT-5.1 Instant as a selectable legacy model in ChatGPT, including Plus. Preserve user choice. Sign our petition and share your experience: https://bringback51.pages.dev/
+> Newer does not always mean better. Bring back GPT-5.1 Instant as a selectable legacy model in ChatGPT, including Plus. Preserve user choice. Vote without registration or sign our petition: https://bringback51.pages.dev/
 
 ## Developer community post (English)
 
