@@ -10,7 +10,7 @@ Please share only where relevant and permitted. Do not mass-post, tag unrelated 
 
 ## Short social post (English)
 
-> Newer does not always mean better. Bring back GPT-5.1 Instant, GPT-5.1 Thinking and GPT-4o as optional legacy models. Preserve user choice. Sign the existing petition and share your experience: https://github.com/indila334-lab/bring-back-gpt-5-1-instant
+> Newer does not always mean better. Bring back GPT-5.1 Instant, GPT-5.1 Thinking and GPT-4o as selectable models in ChatGPT, including Plus. Preserve user choice. Sign the existing petition and share your experience: https://github.com/indila334-lab/bring-back-gpt-5-1-instant
 
 ## Developer community post (English)
 
@@ -18,7 +18,11 @@ Please share only where relevant and permitted. Do not mass-post, tag unrelated 
 
 ## Short social post (Russian)
 
-> Новее не всегда означает лучше. Верните GPT-5.1 Instant, GPT-5.1 Thinking и GPT-4o как опциональные Legacy-модели. Дайте пользователям право выбора. Существующая петиция и открытый проект: https://github.com/indila334-lab/bring-back-gpt-5-1-instant
+> Новее не всегда означает лучше. Верните GPT-5.1 Instant, GPT-5.1 Thinking и GPT-4o в список доступных моделей ChatGPT, в том числе на Plus. Дайте пользователям право выбора. Существующая петиция и открытый проект: https://github.com/indila334-lab/bring-back-gpt-5-1-instant
+
+## Scope
+
+Our request is model availability in ChatGPT, including Plus. Pricing, tokens and usage limits are left to OpenAI. The independent petition may contain additional requests.
 
 ## Suggested discovery topics
 
