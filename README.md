@@ -39,6 +39,10 @@ Our goal is to collect useful, voluntary observations, not to manufacture consen
 
 Please do not publish private conversations, credentials, personal identifiers or other people's information without permission.
 
+## Public research history
+
+See [GPT-5.1 research history and community discussions](MODEL_HISTORY.md) for documented contributors, official sources, and relevant public conversations. Mention does not imply endorsement.
+
 ## Independence
 
 This repository is an independent initiative, not affiliated with OpenAI or the petition organizer. It links to an existing external petition rather than splitting signatures across competing campaigns. We do not collect signatures or donations ourselves.
