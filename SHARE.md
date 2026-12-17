@@ -1,13 +1,13 @@
 # Share the initiative
 
-Please share only where relevant and permitted. Do not mass-post, tag unrelated maintainers, or submit repeated petition signatures. We are independent of OpenAI and the organizer of the related petition.
+Please share only where relevant and permitted. Do not mass-post, tag unrelated maintainers, or submit repeated petition signatures. We are independent of OpenAI.
 
 ## Public links
 
 - [Campaign website](https://bringback51.pages.dev/)
 - [Our petition](https://www.change.org/BRING_BACK5-1)
 - [GitHub project](https://github.com/indila334-lab/bring-back-gpt-5-1-instant)
-- [Existing Change.org petition](https://www.change.org/p/keep-gpt-5-6-sol-in-chatgpt-plus-bring-back-gpt-5-1-and-gpt-4o-as-legacy-models)
+- [I want GPT-5.1 Instant back! — GitHub appeal](https://github.com/indila334-lab/bring-back-gpt-5-1-instant/issues/2)
 - [Community conversation](https://github.com/indila334-lab/bring-back-gpt-5-1-instant/issues/1)
 
 ## Short social post (English)
@@ -24,7 +24,7 @@ Please share only where relevant and permitted. Do not mass-post, tag unrelated 
 
 ## Scope
 
-Our sole request is GPT-5.1 Instant availability in ChatGPT, including Plus. Pricing, tokens and usage limits are left to OpenAI. The independent petition may contain additional requests.
+Our sole request is GPT-5.1 Instant availability in ChatGPT, including Plus. Pricing, tokens and usage limits are left to OpenAI.
 
 ## Suggested discovery topics
 
