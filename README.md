@@ -4,10 +4,10 @@
 
 An independent, international community initiative advocating for the restoration of GPT-5.1 Instant, GPT-5.1 Thinking and GPT-4o as optional legacy models, and for continued access to GPT-5.6 Sol.
 
-[![Sign the petition](https://img.shields.io/badge/Change.org-Sign%20the%20petition-D9232E?style=for-the-badge)](https://www.change.org/p/keep-gpt-5-6-sol-in-chatgpt-plus-bring-back-gpt-5-1-and-gpt-4o-as-legacy-models)
+[![Sign the petition](https://img.shields.io/badge/Change.org-Sign%20the%20petition-D9232E?style=for-the-badge)](https://www.change.org/BRING_BACK5-1)
 [![GitHub stars](https://img.shields.io/github/stars/indila334-lab/bring-back-gpt-5-1-instant?style=for-the-badge)](https://github.com/indila334-lab/bring-back-gpt-5-1-instant/stargazers)
 
-[Sign the existing community petition](https://www.change.org/p/keep-gpt-5-6-sol-in-chatgpt-plus-bring-back-gpt-5-1-and-gpt-4o-as-legacy-models) · [Share your experience](https://github.com/indila334-lab/bring-back-gpt-5-1-instant/issues/new?template=model-experience.md) · [Contributing](CONTRIBUTING.md) · [Share this initiative](SHARE.md) · [Русский](README.ru.md)
+[Our petition](https://www.change.org/BRING_BACK5-1) · [Related independent petition](https://www.change.org/p/keep-gpt-5-6-sol-in-chatgpt-plus-bring-back-gpt-5-1-and-gpt-4o-as-legacy-models) · [Website](https://bringback51.pages.dev/) · [Share your experience](https://github.com/indila334-lab/bring-back-gpt-5-1-instant/issues/new?template=model-experience.md) · [Contributing](CONTRIBUTING.md) · [Share this initiative](SHARE.md) · [Русский](README.ru.md)
 
 ## Why this matters
 
@@ -21,11 +21,11 @@ Restore GPT-5.1 Instant, GPT-5.1 Thinking and GPT-4o as selectable models direct
 
 We ask for the availability of these models alongside newer ones, not for the reversal of a pricing or token policy. We leave implementation, usage limits, pricing and infrastructure arrangements to OpenAI. API-only access is not a substitute for choice in the ChatGPT interface.
 
-The linked petition is independent and may contain additional requests. Our initiative focuses on model choice.
+The related independent petition may contain additional requests. Our initiative focuses on model choice.
 
 ## How to participate
 
-1. **Sign the existing petition** if you agree with its requests. Please sign only once and follow the platform's rules.
+1. **Sign our petition** if you agree with its request. The related independent petition is also linked above. Please sign each petition at most once and follow the platform's rules.
 2. **Star this repository** to show interest and help others discover it. A star is not a petition signature.
 3. **Open an issue** with a first-hand experience, anonymized comparison, or constructive proposal.
 4. **Share the repository** in relevant communities where such posts are welcome.
@@ -45,6 +45,6 @@ See [GPT-5.1 research history and community discussions](MODEL_HISTORY.md) for d
 
 ## Independence
 
-This repository is an independent initiative, not affiliated with OpenAI or the petition organizer. It links to an existing external petition rather than splitting signatures across competing campaigns. We do not collect signatures or donations ourselves.
+This repository is an independent initiative, not affiliated with OpenAI or the organizer of the related petition. We link to both public petitions on Change.org. Signatures are handled by Change.org; we do not collect them or donations directly.
 
 **Model choice matters. Let's make the case with evidence, respect and persistence.**
