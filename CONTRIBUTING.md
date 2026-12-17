@@ -11,7 +11,7 @@ Thank you for helping make the case for model choice.
 
 ## Community rules
 
-Be respectful. Disagreement and evidence that newer models work better are welcome. No harassment, impersonation, spam, duplicate petition signatures, fabricated results, or claims to represent OpenAI or the petition organizer. Do not publish private messages, personal identifiers, credentials, or someone else's content without permission.
+Be respectful. Disagreement and evidence that newer models work better are welcome. No harassment, impersonation, spam, duplicate petition signatures, fabricated results, or claims to represent OpenAI. Do not publish private messages, personal identifiers, credentials, or someone else's content without permission.
 
 Please only submit material that you have the right to share and agree may be publicly displayed on GitHub. Do not include sensitive conversation excerpts. Summaries and synthetic test prompts are preferred.
 
