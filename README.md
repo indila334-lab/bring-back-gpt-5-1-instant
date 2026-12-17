@@ -15,17 +15,13 @@ A model upgrade can improve benchmark performance while changing other qualities
 
 We want model choice to remain meaningful for users whose workflows or preferences are better served by an earlier release.
 
-## What we ask OpenAI to consider
+## Our single request to OpenAI
 
-- Restore GPT-5.1 Instant, GPT-5.1 Thinking and GPT-4o as optional legacy models for paying users.
-- Preserve access to GPT-5.6 Sol without a separate additional charge, consistent with the linked petition.
-- Offer meaningful continuity options before retirement: optional legacy access, a clearly defined extended access period, or a voluntary migration path. Advance notice alone is not a substitute for choice.
-- Keep ordinary text conversations with restored Instant models included in eligible subscriptions, without a separate per-token surcharge or mandatory API access.
-- Make any shared token allowances, credit rates, model availability and reset periods transparent before subscription purchase or renewal.
-- Consider sustainable legacy access, including transparent capacity and cost trade-offs.
-- Evaluate conversational and creative quality alongside technical benchmarks.
+Restore GPT-5.1 Instant, GPT-5.1 Thinking and GPT-4o as selectable models directly in ChatGPT, including on the Plus plan, and retain access to GPT-5.6 Sol.
 
-These are community proposals, not claims about OpenAI's current plans. We recognize that safety, infrastructure and maintenance constraints may affect what is feasible.
+We ask for the availability of these models alongside newer ones, not for the reversal of a pricing or token policy. We leave implementation, usage limits, pricing and infrastructure arrangements to OpenAI. API-only access is not a substitute for choice in the ChatGPT interface.
+
+The linked petition is independent and may contain additional requests. Our initiative focuses on model choice.
 
 ## How to participate
 
