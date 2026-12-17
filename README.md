@@ -7,7 +7,7 @@ An independent, international community initiative advocating for the restoratio
 [![Sign the petition](https://img.shields.io/badge/Change.org-Sign%20the%20petition-D9232E?style=for-the-badge)](https://www.change.org/p/keep-gpt-5-6-sol-in-chatgpt-plus-bring-back-gpt-5-1-and-gpt-4o-as-legacy-models)
 [![GitHub stars](https://img.shields.io/github/stars/indila334-lab/bring-back-gpt-5-1-instant?style=for-the-badge)](https://github.com/indila334-lab/bring-back-gpt-5-1-instant/stargazers)
 
-[Sign the existing community petition](https://www.change.org/p/keep-gpt-5-6-sol-in-chatgpt-plus-bring-back-gpt-5-1-and-gpt-4o-as-legacy-models) · [Share your experience](https://github.com/indila334-lab/bring-back-gpt-5-1-instant/issues/new?template=model-experience.md) · [Contributing](CONTRIBUTING.md) · [Русский](README.ru.md)
+[Sign the existing community petition](https://www.change.org/p/keep-gpt-5-6-sol-in-chatgpt-plus-bring-back-gpt-5-1-and-gpt-4o-as-legacy-models) · [Share your experience](https://github.com/indila334-lab/bring-back-gpt-5-1-instant/issues/new?template=model-experience.md) · [Contributing](CONTRIBUTING.md) · [Share this initiative](SHARE.md) · [Русский](README.ru.md)
 
 ## Why this matters
 
