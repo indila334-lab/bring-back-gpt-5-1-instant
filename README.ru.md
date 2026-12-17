@@ -1,10 +1,16 @@
-# Верните GPT-5.1 Instant
+# МЫ ХОТИМ ВОЗВРАЩЕНИЯ GPT-5.1 INSTANT!
 
 **Новее не всегда означает лучше. Дайте пользователям право выбора.**
 
+[![Общий счётчик анонимных голосов](https://bringback51.pages.dev/api/support-badge.svg)](https://bringback51.pages.dev/#support)
+
+### [МЫ ХОТИМ ВОЗВРАЩЕНИЯ GPT-5.1 INSTANT! — Голосовать без регистрации](https://bringback51.pages.dev/#support)
+
+Голос учитывается в единой базе нашего сайта. Картинка на GitHub показывает это же число, но может обновляться с задержкой.
+
 Независимая международная инициатива за возвращение GPT-5.1 Instant как доступной по выбору пользователя Legacy-модели непосредственно в ChatGPT.
 
-[Подписать нашу петицию](https://www.change.org/BRING_BACK5-1) · [Я хочу возвращения GPT-5.1 Instant! — обращение на GitHub](https://github.com/indila334-lab/bring-back-gpt-5-1-instant/issues/2) · [Сайт](https://bringback51.pages.dev/) · [Поделиться опытом](https://github.com/indila334-lab/bring-back-gpt-5-1-instant/issues/new?template=model-experience.md) · [English](README.md)
+[Подписать нашу петицию](https://www.change.org/BRING_BACK5-1) · [Наше открытое обращение на GitHub](https://github.com/indila334-lab/bring-back-gpt-5-1-instant/issues/2) · [Сайт](https://bringback51.pages.dev/) · [Поделиться опытом](https://github.com/indila334-lab/bring-back-gpt-5-1-instant/issues/new?template=model-experience.md) · [English](README.md)
 
 ## Зачем это нужно
 
@@ -20,7 +26,7 @@
 
 ## Как помочь
 
-Подпишите нашу петицию, если согласны с её просьбой. Или поставьте 👍 под [нашим обращением на GitHub](https://github.com/indila334-lab/bring-back-gpt-5-1-instant/issues/2), если у вас есть аккаунт. Соблюдайте правила площадки и не подписывайте одну петицию повторно. Поставьте звезду репозиторию, поделитесь обезличенным опытом в Issues, предложите перевод или исследование через Pull Request. Мы приветствуем и мнения людей, предпочитающих новые модели.
+Подпишите нашу петицию, если согласны с её просьбой. Или [проголосуйте без регистрации](https://bringback51.pages.dev/#support). Соблюдайте правила площадки и не подписывайте одну петицию повторно. Поставьте звезду репозиторию, поделитесь обезличенным опытом в Issues, предложите перевод или исследование через Pull Request. Мы приветствуем и мнения людей, предпочитающих новые модели.
 
 Звёзды и реакции GitHub учитываются отдельно от проверенных подписей Change.org. Мы не собираем пожертвования и не представляем OpenAI.
 
