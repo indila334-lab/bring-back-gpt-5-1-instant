@@ -2,18 +2,25 @@
 
 **Newer does not always mean better. Give users a choice.**
 
-[![Anonymous support — shared website counter](https://bringback51.pages.dev/api/support-badge.svg)](https://bringback51.pages.dev/#support)
-
-### [WE WANT GPT-5.1 INSTANT BACK! — Vote without registration](https://bringback51.pages.dev/#support)
-
-This button opens our shared voting page. No GitHub account or email needed. The badge shows the same anonymous counter (GitHub may cache the image).
-
-An independent, international community initiative advocating for the restoration of GPT-5.1 Instant as a selectable legacy model directly in ChatGPT.
+**Operation Pluto** asks OpenAI to bring back GPT-5.1 Instant as a model you can choose in ChatGPT, including on Plus.
 
 [![Sign the petition](https://img.shields.io/badge/Change.org-Sign%20the%20petition-D9232E?style=for-the-badge)](https://www.change.org/BRING_BACK5-1)
+
+**[Sign for free on Change.org](https://www.change.org/BRING_BACK5-1)** · [Русский](README.ru.md)
+
+If Change.org emails you a confirmation link, follow it to confirm your signature. Donations are optional.
+
+Share the petition with someone who used Instant via [X](https://x.com/intent/tweet?text=Would%20you%20choose%20GPT-5.1%20Instant%20again%3F%20Operation%20Pluto%20asks%20OpenAI%20to%20bring%20it%20back%20as%20an%20option%20in%20ChatGPT%2C%20including%20on%20Plus.%20Sign%20the%20petition%20if%20you%E2%80%99d%20use%20it%20again.&url=https%3A%2F%2Fwww.change.org%2FBRING_BACK5-1) · [Telegram](https://t.me/share/url?url=https%3A%2F%2Fwww.change.org%2FBRING_BACK5-1&text=Would%20you%20choose%20GPT-5.1%20Instant%20again%3F%20Operation%20Pluto%20asks%20OpenAI%20to%20bring%20it%20back%20as%20an%20option%20in%20ChatGPT%2C%20including%20on%20Plus.%20Sign%20the%20petition%20if%20you%E2%80%99d%20use%20it%20again.) · [More ways to share](SHARE.md)
+
+### Anonymous support
+
+[![Anonymous support — shared website counter](https://bringback51.pages.dev/api/support-badge.svg)](https://bringback51.pages.dev/#support)
+
+[Vote without registration](https://bringback51.pages.dev/#support) on our website. This count is separate from Change.org signatures. GitHub may cache the badge.
+
 [![GitHub stars](https://img.shields.io/github/stars/indila334-lab/bring-back-gpt-5-1-instant?style=for-the-badge)](https://github.com/indila334-lab/bring-back-gpt-5-1-instant/stargazers)
 
-[Our petition](https://www.change.org/BRING_BACK5-1) · [Our public GitHub appeal](https://github.com/indila334-lab/bring-back-gpt-5-1-instant/issues/2) · [Website](https://bringback51.pages.dev/) · [Share your experience](https://github.com/indila334-lab/bring-back-gpt-5-1-instant/issues/new?template=model-experience.md) · [Contributing](CONTRIBUTING.md) · [Share this initiative](SHARE.md) · [Русский](README.ru.md)
+[Our public GitHub appeal](https://github.com/indila334-lab/bring-back-gpt-5-1-instant/issues/2) · [Website](https://bringback51.pages.dev/) · [Share your experience](https://github.com/indila334-lab/bring-back-gpt-5-1-instant/issues/new?template=model-experience.md) · [Contributing](CONTRIBUTING.md)
 
 ## Why this matters
 
