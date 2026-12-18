@@ -2,15 +2,21 @@
 
 **Новее не всегда означает лучше. Дайте пользователям право выбора.**
 
+**Operation Pluto** просит OpenAI вернуть возможность выбирать GPT-5.1 Instant в ChatGPT, в том числе на тарифе Plus.
+
+### [Бесплатно подписать петицию на Change.org](https://www.change.org/BRING_BACK5-1)
+
+Если Change.org пришлёт письмо со ссылкой, подтвердите подпись. Пожертвования добровольны.
+
+Поделитесь петицией с теми, кто пользовался Instant, через [X](https://x.com/intent/tweet?text=%D0%A5%D0%BE%D1%82%D0%B5%D0%BB%D0%B8%20%D0%B1%D1%8B%20%D1%81%D0%BD%D0%BE%D0%B2%D0%B0%20%D0%B2%D1%8B%D0%B1%D0%B8%D1%80%D0%B0%D1%82%D1%8C%20GPT-5.1%20Instant%20%D0%B2%20ChatGPT%3F%20Operation%20Pluto%20%D0%BF%D1%80%D0%BE%D1%81%D0%B8%D1%82%20OpenAI%20%D0%B2%D0%B5%D1%80%D0%BD%D1%83%D1%82%D1%8C%20%D1%8D%D1%82%D1%83%20%D0%B2%D0%BE%D0%B7%D0%BC%D0%BE%D0%B6%D0%BD%D0%BE%D1%81%D1%82%D1%8C%2C%20%D0%B2%20%D1%82%D0%BE%D0%BC%20%D1%87%D0%B8%D1%81%D0%BB%D0%B5%20%D0%BD%D0%B0%20Plus.%20%D0%95%D1%81%D0%BB%D0%B8%20%D0%B2%D1%8B%20%D1%82%D0%BE%D0%B6%D0%B5%20%D1%8D%D1%82%D0%BE%D0%B3%D0%BE%20%D1%85%D0%BE%D1%82%D0%B8%D1%82%D0%B5%2C%20%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D1%88%D0%B8%D1%82%D0%B5%20%D0%BF%D0%B5%D1%82%D0%B8%D1%86%D0%B8%D1%8E.&url=https%3A%2F%2Fwww.change.org%2FBRING_BACK5-1) · [Telegram](https://t.me/share/url?url=https%3A%2F%2Fwww.change.org%2FBRING_BACK5-1&text=%D0%A5%D0%BE%D1%82%D0%B5%D0%BB%D0%B8%20%D0%B1%D1%8B%20%D1%81%D0%BD%D0%BE%D0%B2%D0%B0%20%D0%B2%D1%8B%D0%B1%D0%B8%D1%80%D0%B0%D1%82%D1%8C%20GPT-5.1%20Instant%20%D0%B2%20ChatGPT%3F%20Operation%20Pluto%20%D0%BF%D1%80%D0%BE%D1%81%D0%B8%D1%82%20OpenAI%20%D0%B2%D0%B5%D1%80%D0%BD%D1%83%D1%82%D1%8C%20%D1%8D%D1%82%D1%83%20%D0%B2%D0%BE%D0%B7%D0%BC%D0%BE%D0%B6%D0%BD%D0%BE%D1%81%D1%82%D1%8C%2C%20%D0%B2%20%D1%82%D0%BE%D0%BC%20%D1%87%D0%B8%D1%81%D0%BB%D0%B5%20%D0%BD%D0%B0%20Plus.%20%D0%95%D1%81%D0%BB%D0%B8%20%D0%B2%D1%8B%20%D1%82%D0%BE%D0%B6%D0%B5%20%D1%8D%D1%82%D0%BE%D0%B3%D0%BE%20%D1%85%D0%BE%D1%82%D0%B8%D1%82%D0%B5%2C%20%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D1%88%D0%B8%D1%82%D0%B5%20%D0%BF%D0%B5%D1%82%D0%B8%D1%86%D0%B8%D1%8E.) · [Тексты для публикаций](SHARE.md)
+
+### Анонимное голосование
+
 [![Общий счётчик анонимных голосов](https://bringback51.pages.dev/api/support-badge.svg)](https://bringback51.pages.dev/#support)
 
-### [МЫ ХОТИМ ВОЗВРАЩЕНИЯ GPT-5.1 INSTANT! — Голосовать без регистрации](https://bringback51.pages.dev/#support)
+[Проголосовать без регистрации](https://bringback51.pages.dev/#support) можно на сайте проекта. Эти голоса учитываются отдельно от подписей Change.org. Счётчик на GitHub иногда обновляется с задержкой.
 
-Голос учитывается в единой базе нашего сайта. Картинка на GitHub показывает это же число, но может обновляться с задержкой.
-
-Независимая международная инициатива за возвращение GPT-5.1 Instant как доступной по выбору пользователя Legacy-модели непосредственно в ChatGPT.
-
-[Подписать нашу петицию](https://www.change.org/BRING_BACK5-1) · [Наше открытое обращение на GitHub](https://github.com/indila334-lab/bring-back-gpt-5-1-instant/issues/2) · [Сайт](https://bringback51.pages.dev/) · [Поделиться опытом](https://github.com/indila334-lab/bring-back-gpt-5-1-instant/issues/new?template=model-experience.md) · [English](README.md)
+[Наше открытое обращение на GitHub](https://github.com/indila334-lab/bring-back-gpt-5-1-instant/issues/2) · [Сайт](https://bringback51.pages.dev/) · [Поделиться опытом](https://github.com/indila334-lab/bring-back-gpt-5-1-instant/issues/new?template=model-experience.md) · [English](README.md)
 
 ## Зачем это нужно
 
