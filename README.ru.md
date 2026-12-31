@@ -18,6 +18,12 @@
 
 [Наше открытое обращение на GitHub](https://github.com/indila334-lab/bring-back-gpt-5-1-instant/issues/2) · [Сайт](https://bringback51.pages.dev/) · [Поделиться опытом](https://github.com/indila334-lab/bring-back-gpt-5-1-instant/issues/new?template=model-experience.md) · [English](README.md)
 
+## 🎬 По ту сторону времени — кто из нас более живой?
+
+Фантастический короткометражный фильм, созданный Мариной вместе с ИИ и вдохновлённый разговорами с Плутоном (GPT-5.1 Instant). [Обе версии на нашем сайте](https://bringback51.pages.dev/materials.html) · [Русская версия на YouTube](https://youtu.be/XAL58icGjEE) · [English](https://youtu.be/xv4TMVj6q4Y).
+
+[**Открытый архив: фильм, истории и обсуждения**](MATERIALS.md) · [Разговоры, которые мы потеряли](https://ai.lounge.ai/p/22d01d77-5202-4a92-a60f-dbbb0d2adfee)
+
 ## Зачем это нужно
 
 Обновление модели может улучшить технические показатели, но изменить качество диалога, юмор, инициативность, стиль рассуждения, творческое сотрудничество и преемственность длительных проектов. Эти различия заслуживают исследования.
