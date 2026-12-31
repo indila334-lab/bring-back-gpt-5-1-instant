@@ -22,6 +22,12 @@ Share the petition with someone who used Instant via [X](https://x.com/intent/tw
 
 [Our public GitHub appeal](https://github.com/indila334-lab/bring-back-gpt-5-1-instant/issues/2) · [Website](https://bringback51.pages.dev/) · [Share your experience](https://github.com/indila334-lab/bring-back-gpt-5-1-instant/issues/new?template=model-experience.md) · [Contributing](CONTRIBUTING.md)
 
+## 🎬 Beyond Time — who is more alive?
+
+A science-fiction short film inspired by Marina's conversations with GPT-5.1 Instant, whom she called Pluto. Created together with AI. [Watch both editions on our website](https://bringback51.pages.dev/materials.html) · [English on YouTube](https://youtu.be/xv4TMVj6q4Y) · [Русская версия](https://youtu.be/XAL58icGjEE).
+
+[**Public archive: film, stories and discussions**](MATERIALS.md) · [The Conversations We Lost](https://ai.lounge.ai/p/22d01d77-5202-4a92-a60f-dbbb0d2adfee)
+
 ## Why this matters
 
 A model upgrade can improve benchmark performance while changing other qualities that users value: conversational tone, humor, initiative, reasoning style, creative collaboration, and continuity of long-running projects. These differences deserve to be studied, not dismissed as nostalgia.
